@@ -11,6 +11,11 @@
 // so every run produces byte-identical output.
 //
 // Run with: node main.ts  (Node.js 22.18+, standard library only)
+//
+// Revision note (worker session, 10 Dec 2026): header documentation added
+// after the first verification run — the story sentence itself is unchanged
+// (186 characters, one sentence, verified byte-identical output before
+// and after). Gate: 1-200 characters, exactly one sentence.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
